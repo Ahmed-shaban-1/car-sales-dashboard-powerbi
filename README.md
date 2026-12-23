@@ -1,40 +1,35 @@
-# power-bi
-📊 Car Sales Analysis | Power BI Project
+# Car Sales Dashboard — Power BI
 
-This project focuses on analyzing a car sales dataset to extract meaningful insights about customer behavior, sales performance, and pricing patterns.
+A two-page Power BI report built on a car sales dataset, made to answer the questions a sales team actually asks: which customers and models matter, how regions perform, and where pricing can be adjusted.
 
-🔍 Project Overview
+![Overview page](screenshots/dashboard-overview.png)
 
-Cleaned and transformed raw data for analysis
+## Report pages
 
-Built a structured data model with relationships
+**Overview**
 
-Created calculated columns & DAX measures
+- KPI cards for YTD Total Sales, YTD Average Sales and YTD Cars Sold, each with its month-over-month change and the MTD figure
+- YTD sales weekly trend (line chart)
+- YTD total sales by body style and by colour (donut charts)
+- YTD cars sold by dealer region (map)
+- Company-wise sales trend table: average price, cars sold, total sales and percentage of YTD total
+- Slicers for body style, dealer name, transmission and engine
 
-Designed an interactive dashboard for business insights
+![Details page](screenshots/dashboard-details.png)
 
-📈 Key Analysis
+**Details**
 
-Customer segmentation based on income & demographics
+- A car-level table (Car_Id, date, customer, dealer, company, colour, model, total sales) under the same KPI header, so any summary number can be traced back to the rows behind it
 
-Sales performance by brand, model, and region
+## Files
 
-Price distribution and its impact on purchasing decisions
+- `car-sales-dashboard.pbix` — the Power BI Desktop file
+- `screenshots/` — captures of both report pages
 
-Trends and patterns in car sales
+## Tools
 
-🛠 Tools & Skills
+Power BI Desktop: data cleaning and shaping, a data model with related tables, DAX measures for the KPI cards, and the report layout.
 
-Power BI
+## Notes
 
-Data Modeling
-
-DAX
-
-Data Cleaning & Transformation
-
-💡 Objective
-
-To demonstrate how raw data can be transformed into actionable insights that support business decision-making.
-
-⭐ Feel free to explore the dashboard and share your feedback.
+The `.pbix` is the working file, so the screenshots are here to show the result without opening Power BI.
